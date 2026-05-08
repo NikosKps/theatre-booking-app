@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "TheatreApp",
+    "slug": "theatre-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.theatreapp"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}
