@@ -1,4 +1,4 @@
-# 🎭 Theatre Booking App — CN6035
+# 🎭 Theatre Booking App
 
 A mobile application for booking seats at theatre performances.  
 **Stack:** React Native · Node.js/Express · MariaDB · JWT Authentication
